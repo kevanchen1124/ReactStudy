@@ -1,0 +1,142 @@
+:root {
+  /* 全域色票：集中管理主題色，方便後續快速調整。 */
+  --bg: #f4f7fb;
+  --text: #0f172a;
+  --muted: #475569;
+  --card: #ffffff;
+  --accent: #0f766e;
+}
+
+* {
+  /* 讓 padding/border 不會把元素撐爆。 */
+  box-sizing: border-box;
+}
+
+html,
+body {
+  /* 基礎版面與背景氛圍設定。 */
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at top right, #e2e8f0, var(--bg) 40%);
+  color: var(--text);
+  font-family: "Segoe UI", "Noto Sans", sans-serif;
+}
+
+a {
+  /* 統一連結視覺。 */
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  /* 按鈕基礎樣式。 */
+  border: 0;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #ffffff;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+button:disabled {
+  /* disabled 時顯示不可操作狀態。 */
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+input[type="text"],
+input[type="password"] {
+  /* 表單輸入框基礎樣式。 */
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 1rem;
+}
+
+.container {
+  /* 主要內容區：限制寬度並置中。 */
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+.card {
+  /* 卡片區塊：提供資訊分段閱讀。 */
+  background: var(--card);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 12px 0;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+.nav {
+  /* 導覽列水平排列。 */
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.muted {
+  /* 次要文字顏色。 */
+  color: var(--muted);
+}
+
+.stack {
+  /* 小型元件內的橫向排列容器。 */
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.mono {
+  /* 除錯資訊使用等寬字體。 */
+  font-family: Consolas, Menlo, monospace;
+}
+
+.response-block {
+  /* 原始 API 回應顯示區。 */
+  white-space: pre-wrap;
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 8px;
+  padding: 12px;
+  overflow-x: auto;
+}
+
+.form-card {
+  /* 登入表單區塊。 */
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-row {
+  /* 一列欄位（標籤 + 輸入框）。 */
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-check {
+  /* checkbox 橫向排列。 */
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.error-text {
+  color: #b91c1c;
+  margin: 0;
+}
+
+.ok-text {
+  color: #047857;
+  margin: 0;
+}
